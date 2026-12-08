@@ -1,0 +1,537 @@
+
+/* Основно оформление на страницата */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #263d55;
+}
+
+/* Заглавна част */
+
+header {
+    background-color: #345b85;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+header p {
+    font-size: 20px;
+    margin: 10px 0 0;
+}
+
+/* Навигационно меню */
+
+nav {
+    background-color: #264766;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Основно съдържание */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+main h2 {
+    color: #345b85;
+    font-size: 28px;
+}
+
+/* Подреждане на учебните раздели */
+
+.razdeli {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* Оформление на отделен раздел */
+
+.razdel {
+    background-color: white;
+    border: 1px solid #d5dfe9;
+    border-radius: 12px;
+    padding: 25px 20px;
+    box-shadow: 0 3px 8px #00000010;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.razdel:hover {
+    background-color: #edf4fc;
+    border-color: #345b85;
+}
+
+.razdel h3 {
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+.razdel p {
+    color: #687889;
+    margin-bottom: 20px;
+}
+
+.razdel button {
+    margin-top: auto;
+}
+
+/* Оформление на бутоните */
+
+button {
+    background-color: #345b85;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #264766;
+}
+
+/* Панел за общ преговор */
+
+.pregovor {
+    background-color: #e2eaf3;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+.pregovor h2 {
+    margin-top: 0;
+}
+
+/* Долна част на страницата */
+
+footer {
+    background-color: #345b85;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* Оформление за таблети */
+
+@media screen and (max-width: 900px) {
+    .razdeli {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Оформление за мобилни телефони */
+
+@media screen and (max-width: 600px) {
+    .razdeli {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 15px;
+    }
+}
+
+/* Списък с уроците */
+
+.uroci {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* Оформление на отделен урок */
+
+.urok {
+    background-color: white;
+    border: 1px solid #d5dfe9;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: left;
+}
+
+.urok h3 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.urok button {
+    flex-shrink: 0;
+}
+
+.urok:hover {
+    background-color: #edf4fc;
+}
+
+/* Уроците на мобилен телефон */
+
+@media screen and (max-width: 600px) {
+    .urok {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Статистика */
+.statistika {
+    font-size: 18px;
+    margin: 20px;
+}
+
+/* Лента за напредък */
+.napredak {
+    max-width: 700px;
+    height: 12px;
+    background-color: #d5dfe9;
+    border-radius: 10px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+.lenta {
+    height: 100%;
+    background-color: #345b85;
+}
+
+/* Учебна карта */
+.karta {
+    box-sizing: border-box;
+    background-color: white;
+    border: 2px solid #345b85;
+    border-radius: 15px;
+    max-width: 700px;
+    min-height: 300px;
+    width: 100%;
+    margin: 25px auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: #263d55;
+    cursor: pointer;
+}
+
+.karta:hover {
+    background-color: #edf4fc;
+}
+
+.strana-karta {
+    color: #345b85;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#tekstKarta {
+    font-size: 26px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.karta small {
+    color: #687889;
+    font-size: 14px;
+}
+
+/* Бутони под картата */
+.butoni-karti {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.znam {
+    background-color: #388e3c;
+}
+
+.znam:hover {
+    background-color: #27632a;
+}
+
+.ne-znam {
+    background-color: #c62828;
+}
+
+.ne-znam:hover {
+    background-color: #a51f1f;
+}
+
+button:disabled,
+button:disabled:hover {
+    background-color: #b0b0b0;
+    cursor: not-allowed;
+}
+
+/* Краен резултат */
+.rezultat {
+    background-color: white;
+    border-radius: 15px;
+    max-width: 500px;
+    padding: 30px;
+    margin: 30px auto;
+}
+
+.rezultat h1 {
+    font-size: 60px;
+    color: #345b85;
+}
+
+.rezultat p {
+    font-size: 20px;
+}
+
+/* Страница Помощ */
+
+.pomosh {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #d5dfe9;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.pomosh h3 {
+    color: #345b85;
+    font-size: 21px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.pomosh h3:first-child {
+    margin-top: 0;
+}
+
+.pomosh p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 0;
+}
+
+.savet {
+    background-color: #e2eaf3;
+    border-left: 5px solid #345b85;
+    border-radius: 6px;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Страница За проекта */
+
+.za-proekta {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #d5dfe9;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.proekt-zaglavie {
+    text-align: center;
+    background-color: #e2eaf3;
+    border-radius: 12px;
+    padding: 30px 20px;
+    margin-bottom: 30px;
+}
+
+.proekt-zaglavie h1 {
+    font-size: 48px;
+    color: #345b85;
+    margin: 0 0 15px;
+}
+
+.proekt-zaglavie h2 {
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.proekt-zaglavie p {
+    color: #687889;
+}
+
+.za-proekta h3 {
+    color: #345b85;
+    font-size: 23px;
+    margin-top: 30px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #d5dfe9;
+}
+
+.za-proekta p,
+.za-proekta li {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.za-proekta li {
+    margin-bottom: 8px;
+}
+
+/* Статистика на учебното съдържание */
+
+.proekt-statistika {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.proekt-chislo {
+    background-color: #e2eaf3;
+    border-radius: 10px;
+    padding: 25px 10px;
+    text-align: center;
+}
+
+.proekt-chislo strong {
+    display: block;
+    font-size: 46px;
+    color: #345b85;
+    margin-bottom: 10px;
+}
+
+.proekt-chislo span {
+    font-size: 17px;
+}
+
+/* Използвани технологии */
+
+.tehnologii {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.tehnologia {
+    border: 1px solid #d5dfe9;
+    border-radius: 10px;
+    padding: 25px 10px;
+    text-align: center;
+}
+
+.tehnologia strong {
+    display: block;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.tehnologia span {
+    font-size: 16px;
+    color: #687889;
+}
+
+.html-tehnologia {
+    border-top: 5px solid #e44d26;
+}
+
+.html-tehnologia strong {
+    color: #e44d26;
+}
+
+.css-tehnologia {
+    border-top: 5px solid #264de4;
+}
+
+.css-tehnologia strong {
+    color: #264de4;
+}
+
+.js-tehnologia {
+    border-top: 5px solid #e5b900;
+}
+
+.js-tehnologia strong {
+    color: #9c8000;
+}
+
+/* Проектен екип */
+
+.proekt-ekip {
+    background-color: #f4f6f9;
+    border-left: 5px solid #345b85;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.proekt-ekip p {
+    margin: 8px 0;
+}
+
+/* Адаптиране за мобилни устройства */
+
+@media (max-width: 600px) {
+    .za-proekta {
+        padding: 15px;
+    }
+
+    .proekt-zaglavie h1 {
+        font-size: 36px;
+    }
+
+    .proekt-zaglavie h2 {
+        font-size: 20px;
+    }
+
+    .proekt-statistika,
+    .tehnologii {
+        grid-template-columns: 1fr;
+    }
+}

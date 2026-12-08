@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Знам ли?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Заглавна част -->
+    <header>
+        <h1>Знам ли?</h1>
+        <p>Информационни технологии – 8. клас</p>
+    </header>
+
+    <!-- Навигационно меню -->
+    <nav>
+        <a href="index.html">Начало</a>
+        <a href="#pomosh" onclick="pokazhiPomosh(); return false;">Помощ</a>
+        <a href="#proekt" onclick="pokazhiProekt(); return false;">За проекта</a>
+    </nav>
+
+    <!-- Основно съдържание -->
+    <main>
+
+        <h2>Избери учебен раздел</h2>
+        <p>Учи и проверявай знанията си с учебни карти.</p>
+
+        <!-- Учебни раздели -->
+        <div class="razdeli">
+
+            <div class="razdel">
+                <h3>Компютърни мрежи и услуги</h3>
+                <p>3 урока</p>
+                <button onclick="otvoriRazdel(1)">Отвори</button>
+            </div>
+
+            <div class="razdel">
+                <h3>Компютърни системи</h3>
+                <p>5 урока</p>
+                <button onclick="otvoriRazdel(2)">Отвори</button>
+            </div>
+
+            <div class="razdel">
+                <h3>Приложни програми</h3>
+                <p>3 урока</p>
+                <button onclick="otvoriRazdel(3)">Отвори</button>
+            </div>
+
+            <div class="razdel">
+                <h3>Изкуствен интелект</h3>
+                <p>3 урока</p>
+                <button onclick="otvoriRazdel(4)">Отвори</button>
+            </div>
+
+            <div class="razdel">
+                <h3>Създаване на уеб сайтове</h3>
+                <p>5 урока</p>
+                <button onclick="otvoriRazdel(5)">Отвори</button>
+            </div>
+
+            <div class="razdel">
+                <h3>Работа по проект</h3>
+                <p>2 урока</p>
+                <button onclick="otvoriRazdel(6)">Отвори</button>
+            </div>
+
+        </div>
+
+        <!-- Общ преговор -->
+        <div class="pregovor">
+            <h2>Общ преговор</h2>
+            <p>Провери знанията си от всички учебни раздели.</p>
+            <button onclick="obshtPregovor()">Започни</button>
+        </div>
+
+    </main>
+
+    <!-- Долна част на страницата -->
+    <footer>
+        <p>ЕГ „Иван Вазов“ – гр. Смолян</p>
+        <p>2026/2027 учебна година</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="data/01_mrezhi/urok01.js"></script>
+    <script src="data/01_mrezhi/urok02.js"></script>
+    <script src="data/01_mrezhi/urok03.js"></script>
+    <script src="data/02_sistemi/urok04.js"></script>
+    <script src="data/02_sistemi/urok05.js"></script>
+    <script src="data/02_sistemi/urok06.js"></script>
+    <script src="data/02_sistemi/urok07.js"></script>
+    <script src="data/02_sistemi/urok08.js"></script>
+    <script src="data/03_programi/urok09.js"></script>
+    <script src="data/03_programi/urok10.js"></script>
+    <script src="data/03_programi/urok11.js"></script>
+    <script src="data/04_ai/urok12.js"></script>
+    <script src="data/04_ai/urok13.js"></script>
+    <script src="data/04_ai/urok14.js"></script>
+    <script src="data/05_web/urok15.js"></script>
+    <script src="data/05_web/urok16.js"></script>
+    <script src="data/05_web/urok17.js"></script>
+    <script src="data/05_web/urok18.js"></script>
+    <script src="data/05_web/urok19.js"></script>
+    <script src="data/06_proekti/urok20.js"></script>
+    <script src="data/06_proekti/urok21.js"></script>
+</body>
+</html>
