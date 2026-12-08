@@ -360,7 +360,15 @@ function pokazhiProekt() {
             <h3>Източници и лиценз</h3>
             <p>Учебни материали по информационни технологии за 8. клас.</p>
             <p>При разработването на проекта е използван генеративен изкуствен интелект – ChatGPT.</p>
-            <p>Предвиден лиценз на програмния код: GNU General Public License v3.0.</p>
+            <p>Програмният код на проекта се разпространява
+            под лиценз GNU General Public License v3.0 (GPL-3.0).</p>
+
+            <p>
+                <a href="https://github.com/yordankakondova-hub/znamli-it8/blob/main/LICENSE"
+                   target="_blank" rel="noopener noreferrer">
+                    Пълен текст на лиценза
+                </a>
+            </p>
         </div>
 
         <button onclick="location.reload()">Към началото</button>
